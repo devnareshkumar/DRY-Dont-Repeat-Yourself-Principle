@@ -1,0 +1,14 @@
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\bin\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.exe
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\bin\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.deps.json
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\bin\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.runtimeconfig.json
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\bin\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.dll
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\bin\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.pdb
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.AssemblyInfoInputs.cache
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.AssemblyInfo.cs
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.csproj.CoreCompileInputs.cache
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.dll
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\refint\DRY-Dont-Repeat-Yourself-Principle.dll
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.pdb
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\DRY-Dont-Repeat-Yourself-Principle.genruntimeconfig.cache
+C:\Users\nk812\Downloads\DRY-Complete-CodeRepo\DRY-Dont-Repeat-Yourself-Principle\obj\Debug\net7.0\ref\DRY-Dont-Repeat-Yourself-Principle.dll
